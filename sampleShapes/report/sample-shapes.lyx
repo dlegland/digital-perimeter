@@ -1,0 +1,636 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\begin_preamble
+\usepackage[dvipsnames]{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\definecolor{bl}{rgb}{0.0,0.2,0.6}
+\definecolor{mygreen}{rgb}{0,0.6,0}
+\definecolor{mygray}{rgb}{0.5,0.5,0.5}
+\definecolor{lightgray}{rgb}{0.95,0.95,0.95}
+\definecolor{mymauve}{rgb}{0.58,0,0.82}
+\hypersetup{colorlinks=true, citecolor=blue, linkcolor=blue}
+% package that modifies style of section headers
+\addtokomafont{section}{\color{bl}\scshape \selectfont}
+\addtokomafont{subsection}{\color{bl}\scshape \selectfont}
+\addtokomafont{subsubsection}{\color{bl}\scshape \selectfont}
+% setup font style for different title elements
+\setkomafont{title}{\color{bl} \bfseries \scshape}
+\setkomafont{author}{\centering \small}
+\setkomafont{date}{\centering \small}
+% Change the abstract environment
+\usepackage[runin]{abstract}		% runin option for a run-in title
+\setlength\absleftindent{30pt}		% left margin
+\setlength\absrightindent{30pt}		% right margin
+\abslabeldelim{\quad }
+\setlength{\abstitleskip}{-10pt}
+\renewcommand{\abstractname}{}
+\renewcommand{\abstracttextfont}{\color{bl} \small \slshape }	% slanted text
+% Custom headers and adapted to KOMA-Script
+\usepackage{scrlayer-scrpage}
+\usepackage{lastpage}
+% header
+%\lehead*{\slshape\rightmark}
+%\rohead*{\slshape\rightmark}
+% footer
+\KOMAoptions{footsepline=on}
+\ofoot{\footnotesize page \thepage\ / \pageref{LastPage}}
+\ifoot{\footnotesize \jobname}
+% right section with number
+\renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
+% Added by lyx2lyx
+\usepackage[charter]{mathdesign}
+% setup of figure captions
+\usepackage[format=plain,font=it,labelfont=bf]{caption}
+% some info for populating document title page
+\author{D. Legland}
+\date{\today}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf2
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement h
+\float_alignment class
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine natbib
+\cite_engine_type authoryear
+\biblio_style plainnat
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 2
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 2
+\paperpagestyle default
+\tablestyle default
+\listings_params "language=Java,numbers=left,tabsize=2,frame=single,breaklines=true,basicstyle={\scriptsize\ttfamily},commentstyle={\color{OliveGreen}\itshape},stringstyle={\color{red}},aboveskip=5pt"
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Sample shapes collection
+\end_layout
+
+\begin_layout Section
+Introduction
+\end_layout
+
+\begin_layout Standard
+This document presents a collection of test images that were used for validating measurement of quantitative features on binary images.
+ This collection is primarily used as companion for the article "How to measure the perimeter from digital images",
+ submitted for publication in F1000 Research 
+\begin_inset CommandInset citation
+LatexCommand citep
+key "Legland_2026_F1000Research"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Shape collection
+\end_layout
+
+\begin_layout Standard
+Shapes were generated to study the impact of position and orientation of the shapes with respect to the digitization grid.
+ Therefore,
+ for each reference shape,
+ several discrete variations were generated,
+ by randomizing the shape center within the center pixel of the image,
+ and randomizing the orientation between 0 and 180 degrees.
+ All random realizations were concatenated into multi-page tiff stack,
+ where each slice contains a discretized version of the shape.
+ Shapes were generated within the MATLAB environment,
+ using the MatImage and MatGeom libraries 
+\begin_inset CommandInset citation
+LatexCommand citep
+key "Legland_2025_SoftwareX"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Simple shapes
+\end_layout
+
+\begin_layout Standard
+First,
+ shapes with well-known geometric properties were generated (see Fig.
+\begin_inset space ~
+\end_inset
+
+1).
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+disk
+\series default
+ with radius 50 pixels (
+\begin_inset Formula $p\simeq314.16$
+\end_inset
+
+)
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+square
+\series default
+ with side length 100 pixels (
+\begin_inset Formula $p=400$
+\end_inset
+
+)
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+ellipse
+\series default
+ with radius length 40 and 20 pixels (
+\begin_inset Formula $p\simeq193.77)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+lune
+\series default
+ obtained as the difference between two disks;
+ disk radius is 40 pixels,
+ disk centers are 30 pixels appart (
+\begin_inset Formula $p\simeq314.16$
+\end_inset
+
+)
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+rectangle
+\series default
+ with side lengths 80 and 40 pixels (
+\begin_inset Formula $p=240$
+\end_inset
+
+)
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+capsule
+\series default
+ obtained as the union of a rectangle (with side lengths 80 and 40 pixels) and two half-disks (with radius 40) (
+\begin_inset Formula $p\simeq193.77)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Reuleaux triangle
+\series default
+ obtained as the intersection of three disks with radius 40 (
+\begin_inset Formula $p\simeq125.66)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+egg shape
+\series default
+,
+ obtained as a combination of several disk portions (
+\begin_inset Formula $p\simeq216.10$
+\end_inset
+
+)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/simple_shapes.png
+	width 75text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/simple_shapes2.png
+	width 75text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Simple shapes
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Periodic shapes
+\end_layout
+
+\begin_layout Standard
+Using shapes whose contour is defined with a polar curve allows to provide more variability in the shapes.
+ Polar curves 
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+
+\begin_inset Formula $\rho(\theta)$
+\end_inset
+
+ 
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+were defined by the five parameters 
+\begin_inset Formula $[x_{c},y_{c},r_{out},r_{int},\theta_{0}]$
+\end_inset
+
+ where 
+\begin_inset Formula $(x_{c},y_{c})$
+\end_inset
+
+ is the center of the shape,
+ 
+\begin_inset Formula $r_{out}$
+\end_inset
+
+ and 
+\begin_inset Formula $r_{in}$
+\end_inset
+
+ correspond to the outer and inner radius respectively,
+ and 
+\begin_inset Formula $\theta_{0}$
+\end_inset
+
+ is the relative orientation of the shape with respect to the horizontal.
+ The polar equation of the shape around the center 
+\begin_inset Formula $(x_{c},y_{c})$
+\end_inset
+
+ is given by:
+\begin_inset Formula 
+\begin{equation}
+\rho(\theta)=\frac{(r_{out}+r_{in})}{2}+\frac{(r_{out}-r_{in})}{2}\cos\left(n\left(\theta-\theta_{0}\right)\right)
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/trefoil.png
+	width 20text%
+
+\end_inset
+
+
+\begin_inset Graphics
+	filename images/starfish.png
+	width 20text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Periodic shapes.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The parameter 
+\begin_inset Formula $n$
+\end_inset
+
+ corresponds to the number of lobes in the shape.
+ Two families of shapes were considered (see Fig.
+\begin_inset space ~
+\end_inset
+
+2):
+\end_layout
+
+\begin_layout Itemize
+"
+\series bold
+trefoil
+\series default
+" shape (
+\begin_inset Formula $n=3$
+\end_inset
+
+),
+ with outer radius 40 pixels and inner radius 20 pixels
+\end_layout
+
+\begin_layout Itemize
+"
+\series bold
+starfish
+\series default
+" shape (
+\begin_inset Formula $n=5$
+\end_inset
+
+),
+ with outer radius 40 pixels and inner radius 25 pixels
+\end_layout
+
+\begin_layout Standard
+The perimeter of polar curves was obtained by discretizing the curves with a large number of points,
+ and computing the length of the resulting polygon.
+ In practice,
+ 1000 vertices were used.
+\end_layout
+
+\begin_layout Subsection
+Random shapes
+\end_layout
+
+\begin_layout Standard
+Additionally a collection of random shapes is provided.
+ A random "polar" polygon is first generated,
+ by considering regular division of the directions,
+ and generating random distances to origin.
+ Then,
+ positions between polygon vertices are interpolated using cubic BSpline interpolation.
+ A number of eight directions was used.
+ The principle of computation and a selection of generated shapes are shown on Figure
+\begin_inset space ~
+\end_inset
+
+3.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/sample_BSplinePolygon.png
+	width 35text%
+
+\end_inset
+
+
+\begin_inset Graphics
+	filename images/random_shapes_00_05.png
+	width 55text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Random shapes generation.
+ Left:
+ generation of a random smooth shape by generating vertices with random distance to the origin and regular angular spacing,
+ then using BSpline interpolation to generate smooth curve.
+ Right:
+ illustration of a selection of generated shapes 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The perimeter of these random shapes were obtained by integrating the Jacobian of the parameterized curves
+\begin_inset Formula 
+\[
+L=\int^{t_{1}}_{t_{0}}\sqrt{\dot{x}^{2}(t)+\dot{y}^{2}(t)}dt
+\]
+
+\end_inset
+
+where 
+\begin_inset Formula $\dot{x}(t)$
+\end_inset
+
+ and 
+\begin_inset Formula $\dot{y}(t)$
+\end_inset
+
+ represent the derivatives of the parametric curves 
+\begin_inset Formula $x(t)$
+\end_inset
+
+ and 
+\begin_inset Formula $y(t)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset bibtex
+LatexCommand bibtex
+btprint "btPrintCited"
+bibfiles "sample-shapes"
+options "apalike"
+encoding "default"
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document
