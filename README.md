@@ -18,7 +18,7 @@ Investigated methods are:
 The **sampleShapes** directory contains (Matlab) scripts for generating synthetic binary images of geometric shapes
 (disks, squares, ellipses...) with various sizes, positions and rotations.
 Images are saved within sub-directories, but are not included in source control.
-They can be found on Zenodo (https://doi.org/10.5281/zenodo.22009959)
+They can be found on Zenodo (https://doi.org/10.5281/zenodo.22009958)
 
 The **imagej** directory contains java code for computing perimeter using ImageJ, either based on the 
 "Analyze particles" feature, or using the [MorphoLibJ library](https://github.com/ijpb/MorphoLibJ). 
